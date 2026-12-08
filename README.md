@@ -2,9 +2,11 @@
 
 **简体中文** | [English](README_EN.md)
 
-[![Version](https://img.shields.io/badge/version-v1.0.1-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0.2-blue.svg)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2011%20x64-lightgrey.svg)](#适用范围)
+
+![Kindle-DX-Monitor 效果示意图](assets/preview.svg)
 
 将 **Kindle DX Graphite（B009 / 2.5.8）** 变成 Windows 独立扩展显示器，通过 USB 网络直连与 VNC 画面传输，支持 0° / 90° / 180° / 270° 四个方向手动切换。
 

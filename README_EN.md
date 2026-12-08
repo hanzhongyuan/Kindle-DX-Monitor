@@ -2,9 +2,11 @@
 
 **English** | [简体中文](README.md)
 
-[![Version](https://img.shields.io/badge/version-v1.0.1-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0.2-blue.svg)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2011%20x64-lightgrey.svg)](#requirements--scope)
+
+![Kindle-DX-Monitor Preview](assets/preview.svg)
 
 Turn a **Kindle DX Graphite (B009 / firmware 2.5.8)** into a standalone **Windows extended display** over USBNetwork and VNC, with driver-level 4-way screen rotation (`0°` / `90°` / `180°` / `270°`).
 
